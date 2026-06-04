@@ -1,0 +1,6 @@
+{
+  "name": "Test Finder Bot",
+  "description": "Interactive configuration console, search playground, and code manager for the Test Finder Telegram Bot, preloaded with 50 multilingual test questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,264 @@
+[
+  {
+    "id": 1,
+    "question": "What is the capital of France?",
+    "answer": "Paris",
+    "keywords": [
+      "capital of france",
+      "france",
+      "paris",
+      "french capital"
+    ]
+  },
+  {
+    "id": 2,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_b7eb6cee92b0.jpg",
+    "answer_image": "data/answers/a_eea7a4ab88dc.jpg",
+    "keywords": [
+      "sqrt11+sqrt3"
+    ]
+  },
+  {
+    "id": 3,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_a732bbd8bbde.jpg",
+    "answer_image": "data/answers/a_f88c7cc38298.jpg",
+    "keywords": [
+      "2log20",
+      "2log202",
+      "log205"
+    ]
+  },
+  {
+    "id": 4,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_cc63d92c6ec0.jpg",
+    "answer_image": "data/answers/a_ca95ea3199a7.jpg",
+    "keywords": [
+      "6(cos",
+      "6(cos2",
+      "6(cos2a",
+      "tg2a"
+    ]
+  },
+  {
+    "id": 5,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_ca355c4e00ff.jpg",
+    "answer_image": "data/answers/a_8e292286b55c.jpg",
+    "keywords": [
+      "grafiklarga mos",
+      "grafiklari rasmda",
+      "oltita funksiyadan",
+      "quyida keltirilgan oltita funksiyadan toʻrttasining grafiklari rasmda tasvirlangan"
+    ]
+  },
+  {
+    "id": 6,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_e4159d88da42.jpg",
+    "answer_image": "data/answers/a_f2997e9fd7fe.jpg",
+    "keywords": [
+      "sqtr2x",
+      "sqtr2x-2",
+      "sqtr2x-2(x",
+      "tenglamani yechib ildizlarining yigʻindisini toping"
+    ]
+  },
+  {
+    "id": 7,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_de1718c002c1.jpg",
+    "answer_image": "data/answers/a_3f27a5709ed5.jpg",
+    "keywords": [
+      "f(4) ni toping",
+      "f(4) toping",
+      "f(x)",
+      "funksiyaning hosilasi"
+    ]
+  },
+  {
+    "id": 8,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_a894a04a4ee6.jpg",
+    "answer_image": "data/answers/a_c02ce7dd7053.jpg",
+    "keywords": [
+      "funksiyaning grafigi tasvirlangan",
+      "rasmda y=-𝑥3+2",
+      "x3+2",
+      "y=-x3"
+    ]
+  },
+  {
+    "id": 9,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_ef291e7c54f2.jpg",
+    "answer_image": "data/answers/a_cdce01c73865.jpg",
+    "keywords": [
+      "ayron",
+      "choy",
+      "kafesida",
+      "kompot",
+      "oshxona",
+      "qahva",
+      "somsa",
+      "yengil nonushta"
+    ]
+  },
+  {
+    "id": 10,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_a413fbded5ca.jpg",
+    "answer_image": "data/answers/a_3067c93fc192.jpg",
+    "keywords": [
+      "80 nafardan",
+      "abituriyentlar",
+      "farhodning",
+      "samarqand universitetida",
+      "test topshirish"
+    ]
+  },
+  {
+    "id": 11,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_d7b2f0929d66.jpg",
+    "answer_image": "data/answers/a_cca31a216f67.jpg",
+    "keywords": [
+      "1",
+      "45 km",
+      "45 km/h",
+      "5 soat",
+      "60 km",
+      "60 km/h",
+      "ahror",
+      "axror",
+      "toshkentdan dala hovliga"
+    ]
+  },
+  {
+    "id": 12,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_95b54ad8eca3.jpg",
+    "answer_image": "data/answers/a_9302cc92ce2e.jpg",
+    "keywords": [
+      "sin 2x",
+      "sin 2x + 2sin2 x = 0",
+      "sin2x",
+      "sin2x+2sin2x=0"
+    ]
+  },
+  {
+    "id": 13,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_ad9e8c331d30.jpg",
+    "answer_image": "data/answers/a_bcf7e9b7cdd6.jpg",
+    "keywords": [
+      "f(x)",
+      "f(x)=-x",
+      "f(x)=-x3+6x",
+      "f(x)=-x3+6x2+1",
+      "funksiyaning o‘sish va kamayish"
+    ]
+  },
+  {
+    "id": 14,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_8b904cb1916e.jpg",
+    "answer_image": "data/answers/a_b9ae7b9aad8f.jpg",
+    "keywords": [
+      "a va b to'g'ri",
+      "a va b togri",
+      "a va b togri chiziqlari",
+      "a va b togri chiziqlari parallel",
+      "agar a va b togri chiziqlari parallel boʻlsa",
+      "agar a va b toʻgʻri chiziqlari parallel boʻlsa",
+      "nomaʼlum x\nburchakning qiymatini toping"
+    ]
+  },
+  {
+    "id": 15,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_6033d28078fd.jpg",
+    "answer_image": "data/answers/a_ec523d88974f.jpg",
+    "keywords": [
+      "gipotenuza",
+      "gipotenuzasi",
+      "katetlaridan biri 8 cm teng boʻlsa",
+      "toʻgʻri burchakli uchburchakning yuzi 60 cm2 ga",
+      "uning gipotenuzasi uzunligini toping",
+      "yuzi 60 cm",
+      "yuzi 60 cm2"
+    ]
+  },
+  {
+    "id": 16,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_1741097caf75.jpg",
+    "answer_image": "data/answers/a_29706b8128e6.jpg",
+    "keywords": [
+      "10% karton",
+      "pitsa",
+      "pitsa qutisi",
+      "pitza",
+      "prizma",
+      "prizma shaklida"
+    ]
+  },
+  {
+    "id": 17,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_35d2eefcaf7b.jpg",
+    "answer_image": "data/answers/a_2b941d166042.jpg",
+    "keywords": [
+      "silinder asosi",
+      "silindir",
+      "silindr asosining",
+      "silinsir asosi",
+      "slindr"
+    ]
+  },
+  {
+    "id": 18,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_5a711fcdfaa2.jpg",
+    "answer_image": "data/answers/a_3154c31c1f46.jpg",
+    "keywords": [
+      "konus kesimi",
+      "konus o'q",
+      "konusning oʻq kesimi"
+    ]
+  },
+  {
+    "id": 19,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_0cfa92ba124f.jpg",
+    "answer_image": "data/answers/a_ce514b76645e.jpg",
+    "keywords": [
+      "a(5; −1; 0)",
+      "a(5;−1;0)",
+      "abcd parallelogrammning"
+    ]
+  },
+  {
+    "id": 20,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_9512b929429e.jpg",
+    "answer_image": "data/answers/a_22903615937d.jpg",
+    "keywords": [
+      "togri burchakli trapetsiyaning asoslari",
+      "toʻgʻri burchakli trapetsiyaning asoslari"
+    ]
+  },
+  {
+    "id": 21,
+    "collection": "1-variant javoblari",
+    "question_image": "data/questions/q_e4513e5ba7f7.jpg",
+    "answer_image": "data/answers/a_c7ad477f355e.jpg",
+    "keywords": [
+      "uchburchakli piramidaning",
+      "uchburchakli piramidaning asosi",
+      "uchburchakli piramidaning asosi katetlari"
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+aiogram>=3.4.1
+rapidfuzz>=3.6.1
+python-dotenv>=1.0.1
+PyMuPDF>=1.23.0
+Pillow>=10.0.0
